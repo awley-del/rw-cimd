@@ -2,8 +2,7 @@
  "client_id": "https://awley-del.github.io/rw-cimd/client.json",
  "client_name": "RW Audit Client",
  "redirect_uris": [
-  "https://rlkln-182-8-35-7.run.pinggy-free.link/cb",
-  "https://awley-del.github.io/rw-cimd/cb.html"
+  "https://vgcoo-103-136-56-197.run.pinggy-free.link/cb"
  ],
  "grant_types": [
   "authorization_code",
@@ -12,9 +11,7 @@
  "response_types": [
   "code"
  ],
- "token_endpoint_auth_methods_supported": [
-  "private_key_jwt"
- ],
+ "token_endpoint_auth_method": "private_key_jwt",
  "jwks": {
   "keys": [
    {
