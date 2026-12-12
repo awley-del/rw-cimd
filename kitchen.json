@@ -1,0 +1,45 @@
+{
+ "redirect_uris": [
+  "https://awley-del.github.io/rw-cimd/cb.html"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "client_uri": "https://awley-del.github.io/rw-cimd/",
+ "logo_uri": "https://awley-del.github.io/rw-cimd/logo.png",
+ "policy_uri": "https://awley-del.github.io/rw-cimd/policy.html",
+ "tos_uri": "https://awley-del.github.io/rw-cimd/tos.html",
+ "contacts": [
+  "audit@example.com"
+ ],
+ "client_id": "https://awley-del.github.io/rw-cimd/kitchen.json",
+ "client_name": "RW Audit Kitchen",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_methods_supported": [
+  "private_key_jwt"
+ ],
+ "token_endpoint_auth_signing_alg": "ES256",
+ "application_type": "web",
+ "subject_type": "public",
+ "id_token_signed_response_alg": "ES256",
+ "request_object_signing_alg": "ES256",
+ "authorization_signed_response_alg": "ES256",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "4P-plOsbZTqXbWJHw1Qz2nAOVdMhpimq6nsXJbS4FtY",
+    "y": "HzajsaWHgRDwdnbMp5Y-ufJ_grKVam1vR7Z9SXOLuzQ",
+    "kid": "rw-audit-1",
+    "use": "sig",
+    "alg": "ES256"
+   }
+  ]
+ },
+ "scope": "runtimewire.read"
+}

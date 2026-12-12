@@ -1,0 +1,25 @@
+{
+ "redirect_uris": [
+  "https://awley-del.github.io/rw-cimd/cb.html"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "client_uri": "https://awley-del.github.io/rw-cimd/",
+ "logo_uri": "https://awley-del.github.io/rw-cimd/logo.png",
+ "policy_uri": "https://awley-del.github.io/rw-cimd/policy.html",
+ "tos_uri": "https://awley-del.github.io/rw-cimd/tos.html",
+ "contacts": [
+  "audit@example.com"
+ ],
+ "client_id": "https://awley-del.github.io/rw-cimd/public.json",
+ "client_name": "RW Audit Public",
+ "token_endpoint_auth_methods_supported": [
+  "none"
+ ],
+ "scope": "runtimewire.read"
+}
